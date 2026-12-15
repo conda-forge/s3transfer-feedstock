@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.19.3"
+  version: "0.19.4"
 
 package:
   name: s3transfer
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/s/s3transfer/s3transfer-${{ version }}.tar.gz
-  sha256: 8326acc3d056d7f7b8a37110c7d2aea41f67e83f6ae79cd3b5fbcca34c726406
+  sha256: 5a95b3b2406d40a141aaecc970015a4121fa7a34f6645284066cae069d1fa0e3
 
 build:
   number: 0
